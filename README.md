@@ -22,4 +22,3 @@ Actualmente sigo perfeccionando mi enfoque en sistemas concurrentes y arquitectu
 ## 📫 Contacto
 
 [LinkedIn](https://linkedin.com/in/renzojse) 
-📧 renzojose1999@gmail.com - [Correo](mailto:renzojose1999@gmail.com)

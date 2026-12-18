@@ -49,13 +49,8 @@ Si estás buscando un perfil de backend o ingeniería de software, [contactame p
 
 ## GitHub
 
-### Stats · Estadísticas
+**845** total contributions / contribuciones totales · **6** public repositories / repositorios públicos
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=RenzoJse&amp;theme=github_dark">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=RenzoJse&amp;theme=github" alt="GitHub stats for RenzoJse / Estadísticas de GitHub de RenzoJse">
-</picture>
+[![GitHub contributions by year / Contribuciones de GitHub por año. 2024: 69, 2025: 758, 2026: 3.](assets/github-contributions.png)](https://github.com/RenzoJse?tab=overview)
 
-### Contributions over the last year · Contribuciones del último año
-
-[![GitHub contribution calendar for RenzoJse / Calendario de contribuciones de RenzoJse](https://ghchart.rshah.org/RenzoJse)](https://github.com/RenzoJse)
+[Live activity / Actividad actual](https://github.com/RenzoJse?tab=overview) · Public profile data / Datos del perfil público · 2026-12-18
